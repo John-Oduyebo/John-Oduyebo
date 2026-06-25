@@ -17,17 +17,15 @@ I build robust backend systems and data-driven models that power real products. 
 | Scalable database design | Order block & market regime analysis |
 
 ---
-
 ## 🧩 Featured projects
 
-| Project | Description | Stack |
-|---|---|---|
-| 📊 **Trading Research Framework** | Quantitative research system for gold/forex market analysis. Includes order block detection, regime analysis, hypothesis testing pipelines, and backtesting frameworks on 10 years of market data. | Python, Pandas, Scikit-learn |
-| 🛠 **Safe Pay API** | Marketplace backend — scalable APIs, Paystack integration, WebSocket support, and database architecture designed for high workload. | Laravel, MySQL, WebSockets |
-| 🤖 **Facial Emotion Recognition** | CNN + SVM hybrid model achieving 75%+ accuracy on 5 emotion classes. Optimised for low-spec hardware using memory-efficient batch processing. | Python, OpenCV, TensorFlow |
-| 🚀 **UFO NADS NFT** | Full-stack Web3 project — smart contracts for minting and raffle system, connected to a complete frontend UI. | Solidity, React |
-| 🗣 **Smart Dictionary** | Voice-powered thesaurus — definitions, synonyms, antonyms via speech input. | Python, NLTK, SpeechRecognition |
-
+| Project                          | Description                                                                                                                                                                                        | Stack                           |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| 🏆 **Street Play**                | Sports competition management platform — multi-role system (4+ user types), real-time match tracking via WebSockets, Google OAuth with secure code-exchange flow, Paystack-powered entry fees & payouts, and a dual-layer player rating engine combining user and system-calculated scores. | Laravel, Sanctum, Reverb, React Native (Expo), Paystack |
+| 📊 **Trading Research Framework** | Quantitative research system for gold/forex market analysis. Includes order block detection, regime analysis, hypothesis testing pipelines, and backtesting frameworks on 10 years of market data. | Python, Pandas, Scikit-learn    |
+| 🛠 **Safe-Keeper API**            | Marketplace backend — scalable APIs, Paystack integration, WebSocket support, and database architecture designed for high workload.                                                                | Laravel, MySQL, WebSockets      |
+| 🤖 **Facial Emotion Recognition** | CNN + SVM hybrid model achieving 75%+ accuracy on 5 emotion classes. Optimised for low-spec hardware using memory-efficient batch processing.                                                      | Python, OpenCV, TensorFlow      |
+| 🗣 **Smart Dictionary**           | Voice-powered thesaurus — definitions, synonyms, antonyms via speech input.                                                                                                                        | Python, NLTK, SpeechRecognition |
 ---
 
 ## ⚙️ Tech stack
